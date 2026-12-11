@@ -77,7 +77,7 @@ Keep in mind that supporting both means doing everything twice: every `AppDataba
 both packages, and every migration has to be written in both `migrations/` directories, with the same file name and the
 SQL of each database.
 
-If you are a WASA student: keep in mind that WASAText strictly requires SQLite.
+If you are a WASA student: keep in mind that WASAText (the old project, **not WasaTextPlus**) strictly requires SQLite.
 
 ### Selecting the database
 
